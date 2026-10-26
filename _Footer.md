@@ -1,0 +1,1 @@
+Smart Piano Fingering · GPL-3.0-only · [Repository](https://github.com/emanuelemerlo/smart-piano-fingering) · [Issues](https://github.com/emanuelemerlo/smart-piano-fingering/issues) · [Changelog](https://github.com/emanuelemerlo/smart-piano-fingering/blob/main/CHANGELOG.md)
